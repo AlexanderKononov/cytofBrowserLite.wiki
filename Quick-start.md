@@ -78,6 +78,20 @@ Clusters abundances across the analyzed samples can be examined in the down left
 
 ![](https://github.com/AlexanderKononov/cytofBrowserLite/blob/master/img/wiki10_CB.jpg?raw=true)
 
+## Annotation
+Groups allocated by clustering can be renamed. The most efficient way is using the "Annotation" section.
+On the top of the main block, you can change the number of scatter plots for simultaneous representation (1). You can change the annotation used for colouring For each plot separately (2). For example, one plot coloured by clusters annotation and other plots coloured by enrichments of lineage markers. According to observe data write the new names for cell population within the choused annotation (3). Click the "Rename" button to rename all cell groups at the time (4).
 
+![](https://github.com/AlexanderKononov/cytofBrowserLite/blob/master/img/wiki11_CB.jpg?raw=true)
+
+## Enrichments
+Section "Enrichments" allowed to examine markers enrichment across the different cell populations.
+The first part of the section is present a  heatmap plot. You can change the annotation used in the heatmap.  Annotation's cell groups represent rows in the heatmap. Markers represent columns. You can save the figure by the same way, by using the drop-down menu of the top-right button.
+
+![](https://github.com/AlexanderKononov/cytofBrowserLite/blob/master/img/12.jpg?raw=true)
+
+The down part of the section represents the marker enrichment deconvolution plot. Choose the marker to detail examination in the top-left drop-down menu. The deconvolution plot shows the enrichment of the target market across each cell population within each sample. Columns are the samples, rows are the cell populations (annotation to cell population can be chosen by top drop-down menu). Enrichment is represented by colour. Additionally the abundance of each cell population represented by a fraction on the relevant tile. Hence the sum of fraction for each column (for each whole sample) is equal to 1.
+
+![](https://github.com/AlexanderKononov/cytofBrowserLite/blob/master/img/13.jpg?raw=true)
 
  
