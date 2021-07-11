@@ -37,3 +37,25 @@ The drawing picture can be also adjusted by settings in the dropdown menus (3). 
 
 The numbers of cells per sample can be checked by bar plot figure. The distributions of marker enrichments can be checked by density plots.
 
+## Gating
+Cells can be manually gated to cell types. To this, go to the "Gating" section. 
+The first tab (1) in the control panel serves to draw an interactive 2D cells density plot.
+Choose the group of cells which you would like to use (2) (From the start "all_cells" group just available. Further, the new gated cell groups will appear in the drop-down menu). Choose the markers for X and Y  axes (3) of the density plot and click the "Plot for gating" button (4).
+
+![](https://github.com/AlexanderKononov/cytofBrowserLite/blob/master/img/wiki3_CB.jpg?raw=true)
+
+The demand density plot will appear on the right side block (1). Each cell of the chosen group is presented as a dot. The high cell density regions of the figure are represented as coloured spots. Colour represents the density magnitude. grab the target region of the figure by mouse (2) (push and drag the left mouse button). When demanded cell population will be chosen you can name it (3) (optionally) and allocate it as a gate by clicking the "Gate chosen cells" button (4).
+
+![](https://github.com/AlexanderKononov/cytofBrowserLite/blob/master/img/wiki4_CB.jpg?raw=true)
+
+When all demanded cell groups will be allocated to the separate gates these gates can be transformed into the annotation. For this transformation, open the "Gate management" tab in the control panel block (1). Then choose the method of transforming (2) (For start and for majority case the "Gates squeezing" method is most appropriate). Then choose the allocated gates from the drop-down menu which would you like to transform to cell groups within the new annotation (3). You can name the new annotation (4) (optional). Click the button "Convert" (5).
+
+![](https://github.com/AlexanderKononov/cytofBrowserLite/blob/master/img/wiki5_CB.jpg?raw=true)
+
+After the transformation of gates to the new annotation, the annotations can be seen in the left down additional blocks with statistic and meta information in the tab "Annotations" (1). The new annotation will be added as an additional column. Gates will be transformed into annotation categories and will be noted by different colours (2).
+
+![](https://github.com/AlexanderKononov/cytofBrowserLite/blob/master/img/wiki6_CB.jpg?raw=true)
+
+This manually allocated annotation will be available for other sections.
+
+
