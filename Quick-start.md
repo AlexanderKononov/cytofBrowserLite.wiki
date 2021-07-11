@@ -58,4 +58,26 @@ After the transformation of gates to the new annotation, the annotations can be 
 
 This manually allocated annotation will be available for other sections.
 
+## Clustering
+The cells can be annotated by the unsupervised clustering method. CytofBrowser uses the FlowSOM algorithm to the clustering data.
+Open the "Clustering" section. The most straightforward way to do so is using the auto-clustering approach.
+ Choose the "automatically detect optimum" in the section of choosing the number of clusters (1). Then you can exclude markers that you would like to do not use for clustering (2) (optional) (You can exclude technical markers or you can leave only lineage markers). Click the button "Clustering" (3).
 
+![](https://github.com/AlexanderKononov/cytofBrowserLite/blob/master/img/wiki7_CB.jpg?raw=true)
+
+After a minute or few minutes, the program will draw the scatter plot into the right side block (1).
+Allocated clusters will be noted by colours. You can save the plot by the drop-down menu at top of the block (2). This figure also allows using of other annotation or marker enrichments as colour representation (3). 
+
+![](https://github.com/AlexanderKononov/cytofBrowserLite/blob/master/img/wiki8_CB.jpg?raw=true)
+
+Additionally, the program estimates the similarity between allocated clusters and represent it as a graph net (1). Nodes on the graph represent the clusters. You can hover the mouse over the node and see the information about the relevant cluster (2). Also, you can click on the node and the cells of the relevant cluster will be emphasized in the top scatter plot (3).
+
+![](https://github.com/AlexanderKononov/cytofBrowserLite/blob/master/img/wiki9_CB.jpg?raw=true)
+
+Clusters abundances across the analyzed samples can be examined in the down left block of statistic and meta information in the "Abundance" tab (1). Each column represents the samples, clusters noted by different colours (2). The abundance plot can be saved by the drop-down menu (3).
+
+![](https://github.com/AlexanderKononov/cytofBrowserLite/blob/master/img/wiki10_CB.jpg?raw=true)
+
+
+
+ 
